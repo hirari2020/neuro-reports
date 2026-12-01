@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>GBS最新動向レポート 2026年12月号｜患者会 会報誌</title>
+<style>
+  :root {
+    --paper:#F2F1EB; --surface:#FCFBF7; --ink:#1D2A2A; --ink-soft:#55635F;
+    --accent:#2E6E62; --accent-deep:#173F38; --accent-tint:#E1EBE5;
+    --gold:#A9762E; --line:#DEDBD0;
+    --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic","Noto Sans JP","Meiryo",system-ui,sans-serif;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","MS PMincho",serif;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.85;
+    -webkit-font-smoothing:antialiased; padding:clamp(20px,5vw,56px) clamp(16px,4vw,32px) 64px; min-height:100%; }
+  .wrap { max-width:940px; margin:0 auto; }
+  .masthead { border-bottom:2px solid var(--accent-deep); padding-bottom:22px; margin-bottom:30px; }
+  .eyebrow { font-size:12.5px; letter-spacing:.16em; color:var(--accent); font-weight:700; margin:0 0 12px; }
+  .masthead h1 { font-family:var(--serif); font-weight:700; font-size:clamp(28px,5.4vw,44px); line-height:1.25; letter-spacing:.01em; margin:0 0 10px; text-wrap:balance; }
+  .masthead .sub { font-size:15px; color:var(--ink-soft); margin:0; }
+  .masthead .sub b { color:var(--ink); font-weight:700; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:40px; }
+  .kpi { background:var(--surface); border:1px solid var(--line); border-radius:4px; border-top:3px solid var(--accent); padding:16px 16px 14px; }
+  .kpi .k-label { font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); margin:0 0 8px; }
+  .kpi .k-value { font-family:var(--serif); font-size:clamp(22px,3.6vw,30px); font-weight:700; line-height:1; font-variant-numeric:tabular-nums; }
+  .kpi .k-value small { font-size:14px; font-weight:700; margin-left:3px; color:var(--ink-soft); }
+  .section { margin-bottom:44px; }
+  .sec-head { display:flex; align-items:baseline; gap:14px; margin-bottom:18px; }
+  .sec-num { font-family:var(--serif); font-size:15px; color:var(--accent); font-weight:700; border:1px solid var(--accent); border-radius:50%; width:30px; height:30px; display:grid; place-items:center; flex:0 0 auto; }
+  .sec-head h2 { font-family:var(--serif); font-size:clamp(19px,3.2vw,24px); font-weight:700; margin:0; line-height:1.3; }
+  .lead { background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:4px; padding:24px clamp(20px,3.5vw,30px); font-size:16.5px; line-height:1.95; }
+  .lead p { margin:0; }
+  .features { display:grid; gap:18px; }
+  .feature { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:22px clamp(20px,3.5vw,28px) 24px; }
+  .f-top { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+  .chip { font-size:11.5px; font-weight:700; letter-spacing:.04em; padding:3px 10px; border-radius:999px; color:#fff; }
+  .chip.research { background:var(--accent); }
+  .chip.kind { background:transparent; color:var(--accent-deep); border:1px solid var(--accent); }
+  .stars { margin-left:auto; font-size:13px; letter-spacing:.1em; color:var(--gold); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .stars span { color:var(--line); }
+  .feature h3 { font-family:var(--serif); font-size:clamp(17.5px,2.9vw,21px); font-weight:700; line-height:1.45; margin:0 0 12px; text-wrap:balance; }
+  .feature .body { margin:0 0 16px; font-size:15.5px; }
+  .impact { background:var(--accent-tint); border-radius:5px; padding:14px 16px; font-size:14.5px; line-height:1.8; }
+  .impact .lab { display:block; font-size:12px; font-weight:700; letter-spacing:.06em; color:var(--accent-deep); margin-bottom:5px; }
+  .src { display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:13px; font-weight:700; color:var(--accent); text-decoration:none; border-bottom:1px solid transparent; }
+  .src:hover { border-bottom-color:var(--accent); }
+  .src::after { content:"\2197"; font-size:12px; }
+  .shifts { display:grid; gap:14px; }
+  .shift { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:18px clamp(18px,3vw,24px); display:grid; grid-template-columns:150px 1fr; gap:6px 22px; align-items:start; }
+  .shift .topic { font-family:var(--serif); font-weight:700; font-size:16px; color:var(--accent-deep); }
+  .shift .fromto { margin:0; font-size:15px; }
+  .shift .fromto .from { color:var(--ink-soft); }
+  .shift .fromto .arrow { color:var(--gold); font-weight:700; margin:0 8px; }
+  .pager { margin-top:48px; display:flex; flex-wrap:wrap; gap:12px; }
+  .pager a { flex:1 1 240px; background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:16px 20px; text-decoration:none; color:var(--accent); font-weight:700; font-size:14.5px; display:flex; align-items:center; gap:10px; transition:transform .12s ease, box-shadow .12s ease; }
+  .pager a:hover { transform:translateY(-1px); box-shadow:0 4px 14px rgba(0,0,0,.05); }
+  .pager a::before { content:"›"; color:var(--gold); font-weight:700; font-size:18px; }
+  .pager a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:8px; }
+  .foot { margin-top:40px; border-top:1px solid var(--line); padding-top:22px; font-size:13px; color:var(--ink-soft); line-height:1.8; }
+  .foot .note { background:#FBF6EC; border:1px solid #EAD9B8; border-radius:5px; padding:14px 16px; margin:0 0 16px; color:#6B5426; }
+  .foot .meta { display:flex; flex-wrap:wrap; gap:6px 20px; margin:0; }
+  .foot .meta span { white-space:nowrap; }
+  a:focus-visible, .src:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+  @media (max-width:720px) { .kpis { grid-template-columns:repeat(2,1fr); } .shift { grid-template-columns:1fr; gap:4px; } }
+  .fade { opacity:0; transform:translateY(8px); animation:rise .6s ease forwards; }
+  .fade:nth-child(2) { animation-delay:.06s; } .fade:nth-child(3) { animation-delay:.12s; }
+  @keyframes rise { to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion:reduce) { .fade { animation:none; opacity:1; transform:none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <p class="eyebrow">患者会 会報誌用 ｜ 月次レポート</p>
+      <h1>今月のGBS最新動向レポート</h1>
+      <p class="sub">ギラン・バレー症候群（Guillain-Barré症候群）　<b>2026年12月号</b></p>
+    </header>
+
+    <section class="kpis" aria-label="今月の概況">
+      <div class="kpi"><p class="k-label">分析対象論文</p><div class="k-value">18<small>件</small></div></div>
+      <div class="kpi"><p class="k-label">重要度4以上</p><div class="k-value">18<small>件</small></div></div>
+      <div class="kpi"><p class="k-label">対象期間</p><div class="k-value" style="font-size:19px">直近1ヶ月</div></div>
+      <div class="kpi"><p class="k-label">最新の論文</p><div class="k-value" style="font-size:19px">11/27</div></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">1</span><h2>今月のトレンド要約</h2></div>
+      <div class="lead"><p>今月は重要度4以上の論文が18件集まりました。最も目を引くのは治療の話題で、病気の原因となるIgG抗体をすばやく分解する新薬「イムリフィダーゼ」の第2相試験と、その意義を論じた解説が同時に報告されました。予防接種では、高齢者向けRSVワクチン接種後のGBSリスクを整理した文献レビューが公表されています。回復期については、退院後90日以内の再入院の実態を調べた米国の大規模調査、症状が長引く方の神経の状態を詳しく調べた研究、気づかれにくい誤嚥（不顕性誤嚥）を内視鏡で見つける検査の報告がありました。このほか、乳幼児や精神疾患をお持ちの方、脊椎手術後など、診断が遅れやすい場面を取り上げた症例報告が複数あり、早く気づくことの大切さがあらためて示されています。</p></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">2</span><h2>特に注目すべきニュース3選</h2></div>
+      <div class="features">
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">治療</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>原因抗体を分解する新薬イムリフィダーゼ、重症GBSで第2相試験</h3>
+          <p class="body">イムリフィダーゼは、GBSの原因と考えられるIgG抗体を短時間で分解する薬です。重症の患者さん27人を対象にした試験では、標準治療（免疫グロブリン療法）に先立って投与したところ、1週間以内に約37%の方が自力で歩けるようになったと報告されました。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>抗体をすばやく減らすという新しい考え方の治療で、回復が早まる可能性が示されました。ただし少人数の第2相試験の段階で、効果は確定していません。比較試験での検証がこれから必要とされており、現時点で一般の診療で使える治療ではありません。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/43076475/" target="_blank" rel="noopener noreferrer">PubMed 43076475</a>
+        </article>
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">予防接種</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>RSVワクチン接種後のGBSリスクを整理した文献レビュー</h3>
+          <p class="body">高齢者がRSVワクチン（タンパク質サブユニット型）を接種したあと、GBSの発症リスクがわずかに高くなることが複数の国の監視データから示されました。発症する人はごく少数で、高齢者にとっては接種の利益のほうが大きいと著者らは評価しています。妊娠中の接種でGBSが増えたという証拠は見つかっていません。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>GBSにかかったことのある方への接種や、他のワクチンとの同時接種については研究がまだ限られています。接種を検討するときは、既往歴を伝えたうえで主治医と相談してください。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/43085009/" target="_blank" rel="noopener noreferrer">PubMed 43085009</a>
+        </article>
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">退院後の生活</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>退院後90日以内に約14%が再入院 ― 米国2,587人の調査</h3>
+          <p class="body">米国の大規模データで、GBSで入院した2,587人のうち364人（14.1%）が退院後90日以内に再入院していました。再入院の約3分の2は退院後30日以内に起きています。理由はGBSそのものの悪化が46.7%で最も多く、感染症（9.6%）、心臓・血管の合併症（6.9%）が続きました。自宅以外の施設へ退院した方は再入院のリスクが約1.7倍でした。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>退院直後の1か月は、症状の変化や発熱などに特に注意したい時期といえます。米国の医療データに基づく観察研究のため、日本の状況にそのまま当てはまるとは限りません。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/42983686/" target="_blank" rel="noopener noreferrer">PubMed 42983686</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">3</span><h2>過去の治療法と比較して進歩が見られた点</h2></div>
+      <div class="shifts">
+        <div class="shift"><div class="topic">抗体へのアプローチ</div><p class="fromto"><span class="from">免疫グロブリン療法や血漿交換で、抗体の働きを抑える・取り除く</span><span class="arrow">→</span>原因となるIgG抗体そのものを酵素で分解する標的治療が臨床試験の段階に入った（効果は検証中）。</p></div>
+        <div class="shift"><div class="topic">長引く症状の理解</div><p class="fromto"><span class="from">長期の障害は、神経線維（軸索）が巻き添えで傷んだ結果と説明</span><span class="arrow">→</span>急性期を過ぎても脱髄が続き、それが後の軸索障害につながる可能性が示され、神経の再生を促す治療の必要性が指摘されている。</p></div>
+        <div class="shift"><div class="topic">飲み込みの評価</div><p class="fromto"><span class="from">むせなどの症状が出てから誤嚥に気づく</span><span class="arrow">→</span>内視鏡による嚥下検査（FEES）で、症状のない誤嚥を早い段階で見つけ、肺炎を予防する取り組みが報告されている。</p></div>
+        <div class="shift"><div class="topic">退院後の見守り</div><p class="fromto"><span class="from">退院後の経過についてまとまったデータが少ない</span><span class="arrow">→</span>再入院の時期・原因・リスク要因が大規模データで示され、退院直後の重点的なフォローの根拠ができつつある。</p></div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="ナビゲーション">
+      <a href="./">この号のトップ（5疾患一覧）へ</a>
+      <a href="../../">バックナンバー一覧へ</a>
+    </nav>
+
+    <footer class="foot">
+      <p class="note">本レポートは、PubMed掲載の実在論文（出典リンクは本物）をAIが要約したものです。要点整理を目的としており、医療上の助言ではありません。掲載論文の多くは症例報告や観察研究で、治療効果が確立したことを意味しません。個々の治療判断は必ず主治医とご相談ください。会報誌へ実掲載する際は、医療監修者による内容確認をおすすめします。</p>
+      <p class="meta"><span>出典：PubMed（各カードのリンク先）</span><span>作成日：2026年12月1日</span><span>公開範囲：リンクを知る方のみ</span></p>
+    </footer>
+  </div>
+</body>
+</html>
