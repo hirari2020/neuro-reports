@@ -1,0 +1,154 @@
+<!doctype html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<title>CIDP最新動向レポート 2027年1月号｜患者会 会報誌</title>
+<style>
+  :root {
+    --paper:#F2F1EB; --surface:#FCFBF7; --ink:#1D2A2A; --ink-soft:#55635F;
+    --accent:#9A5030; --accent-deep:#5E2F1A; --accent-tint:#F0E2D8;
+    --gold:#A9762E; --line:#DEDBD0;
+    --sans:"Hiragino Kaku Gothic ProN","Hiragino Sans","Yu Gothic","YuGothic","Noto Sans JP","Meiryo",system-ui,sans-serif;
+    --serif:"Hiragino Mincho ProN","Yu Mincho","YuMincho","Noto Serif JP","MS PMincho",serif;
+  }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font-family:var(--sans); line-height:1.85;
+    -webkit-font-smoothing:antialiased; padding:clamp(20px,5vw,56px) clamp(16px,4vw,32px) 64px; min-height:100%; }
+  .wrap { max-width:940px; margin:0 auto; }
+  .masthead { border-bottom:2px solid var(--accent-deep); padding-bottom:22px; margin-bottom:30px; }
+  .eyebrow { font-size:12.5px; letter-spacing:.16em; color:var(--accent); font-weight:700; margin:0 0 12px; }
+  .masthead h1 { font-family:var(--serif); font-weight:700; font-size:clamp(28px,5.4vw,44px); line-height:1.25; letter-spacing:.01em; margin:0 0 10px; text-wrap:balance; }
+  .masthead .sub { font-size:15px; color:var(--ink-soft); margin:0; }
+  .masthead .sub b { color:var(--ink); font-weight:700; }
+  .kpis { display:grid; grid-template-columns:repeat(4,1fr); gap:12px; margin-bottom:40px; }
+  .kpi { background:var(--surface); border:1px solid var(--line); border-radius:4px; border-top:3px solid var(--accent); padding:16px 16px 14px; }
+  .kpi .k-label { font-size:11.5px; letter-spacing:.08em; color:var(--ink-soft); margin:0 0 8px; }
+  .kpi .k-value { font-family:var(--serif); font-size:clamp(22px,3.6vw,30px); font-weight:700; line-height:1; font-variant-numeric:tabular-nums; }
+  .kpi .k-value small { font-size:14px; font-weight:700; margin-left:3px; color:var(--ink-soft); }
+  .section { margin-bottom:44px; }
+  .sec-head { display:flex; align-items:baseline; gap:14px; margin-bottom:18px; }
+  .sec-num { font-family:var(--serif); font-size:15px; color:var(--accent); font-weight:700; border:1px solid var(--accent); border-radius:50%; width:30px; height:30px; display:grid; place-items:center; flex:0 0 auto; }
+  .sec-head h2 { font-family:var(--serif); font-size:clamp(19px,3.2vw,24px); font-weight:700; margin:0; line-height:1.3; }
+  .lead { background:var(--surface); border:1px solid var(--line); border-left:4px solid var(--accent); border-radius:4px; padding:24px clamp(20px,3.5vw,30px); font-size:16.5px; line-height:1.95; }
+  .lead p { margin:0; }
+  .features { display:grid; gap:18px; }
+  .feature { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:22px clamp(20px,3.5vw,28px) 24px; }
+  .f-top { display:flex; align-items:center; flex-wrap:wrap; gap:10px; margin-bottom:12px; }
+  .chip { font-size:11.5px; font-weight:700; letter-spacing:.04em; padding:3px 10px; border-radius:999px; color:#fff; }
+  .chip.research { background:var(--accent); }
+  .chip.kind { background:transparent; color:var(--accent-deep); border:1px solid var(--accent); }
+  .stars { margin-left:auto; font-size:13px; letter-spacing:.1em; color:var(--gold); font-variant-numeric:tabular-nums; white-space:nowrap; }
+  .stars span { color:var(--line); }
+  .feature h3 { font-family:var(--serif); font-size:clamp(17.5px,2.9vw,21px); font-weight:700; line-height:1.45; margin:0 0 12px; text-wrap:balance; }
+  .feature .body { margin:0 0 16px; font-size:15.5px; }
+  .impact { background:var(--accent-tint); border-radius:5px; padding:14px 16px; font-size:14.5px; line-height:1.8; }
+  .impact .lab { display:block; font-size:12px; font-weight:700; letter-spacing:.06em; color:var(--accent-deep); margin-bottom:5px; }
+  .src { display:inline-flex; align-items:center; gap:6px; margin-top:14px; font-size:13px; font-weight:700; color:var(--accent); text-decoration:none; border-bottom:1px solid transparent; }
+  .src:hover { border-bottom-color:var(--accent); }
+  .src::after { content:"\2197"; font-size:12px; }
+  .shifts { display:grid; gap:14px; }
+  .shift { background:var(--surface); border:1px solid var(--line); border-radius:6px; padding:18px clamp(18px,3vw,24px); display:grid; grid-template-columns:150px 1fr; gap:6px 22px; align-items:start; }
+  .shift .topic { font-family:var(--serif); font-weight:700; font-size:16px; color:var(--accent-deep); }
+  .shift .fromto { margin:0; font-size:15px; }
+  .shift .fromto .from { color:var(--ink-soft); }
+  .shift .fromto .arrow { color:var(--gold); font-weight:700; margin:0 8px; }
+  .pager { margin-top:48px; display:flex; flex-wrap:wrap; gap:12px; }
+  .pager a { flex:1 1 240px; background:var(--surface); border:1px solid var(--line); border-radius:8px; padding:16px 20px; text-decoration:none; color:var(--accent); font-weight:700; font-size:14.5px; display:flex; align-items:center; gap:10px; transition:transform .12s ease, box-shadow .12s ease; }
+  .pager a:hover { transform:translateY(-1px); box-shadow:0 4px 14px rgba(0,0,0,.05); }
+  .pager a::before { content:"›"; color:var(--gold); font-weight:700; font-size:18px; }
+  .pager a:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:8px; }
+  .foot { margin-top:40px; border-top:1px solid var(--line); padding-top:22px; font-size:13px; color:var(--ink-soft); line-height:1.8; }
+  .foot .note { background:#FBF6EC; border:1px solid #EAD9B8; border-radius:5px; padding:14px 16px; margin:0 0 16px; color:#6B5426; }
+  .foot .meta { display:flex; flex-wrap:wrap; gap:6px 20px; margin:0; }
+  .foot .meta span { white-space:nowrap; }
+  a:focus-visible, .src:focus-visible { outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+  @media (max-width:720px) { .kpis { grid-template-columns:repeat(2,1fr); } .shift { grid-template-columns:1fr; gap:4px; } }
+  .fade { opacity:0; transform:translateY(8px); animation:rise .6s ease forwards; }
+  .fade:nth-child(2) { animation-delay:.06s; } .fade:nth-child(3) { animation-delay:.12s; }
+  @keyframes rise { to { opacity:1; transform:none; } }
+  @media (prefers-reduced-motion:reduce) { .fade { animation:none; opacity:1; transform:none; } }
+</style>
+</head>
+<body>
+  <div class="wrap">
+    <header class="masthead">
+      <p class="eyebrow">患者会 会報誌用 ｜ 月次レポート</p>
+      <h1>今月のCIDP最新動向レポート</h1>
+      <p class="sub">慢性炎症性脱髄性多発根ニューロパチー　<b>2027年1月号</b></p>
+    </header>
+
+    <section class="kpis" aria-label="今月の概況">
+      <div class="kpi"><p class="k-label">分析対象論文</p><div class="k-value">12<small>件</small></div></div>
+      <div class="kpi"><p class="k-label">重要度4以上</p><div class="k-value">12<small>件</small></div></div>
+      <div class="kpi"><p class="k-label">対象期間</p><div class="k-value" style="font-size:19px">直近1ヶ月</div></div>
+      <div class="kpi"><p class="k-label">最新の論文</p><div class="k-value" style="font-size:19px">12/29</div></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">1</span><h2>今月のトレンド要約</h2></div>
+      <div class="lead"><p>今月は重要度の高い論文が12件集まりました。中心は、治療の選択肢が増えたあとの「選び方」と「経過の追い方」です。FcRn阻害薬を含めた治療アルゴリズムの解説、複数の指標を組み合わせて病状を追う標準的なモニタリングツールの提案が出ました。日本からは、エファルチギモドを典型的CIDPと多巣性CIDPの計8人に使った実臨床の報告がありました。一方、IVIgの方が改善する人の割合が高く改善も早いとする間接比較も出ており、薬の使い分けはまだ定まっていません。難治例に対するテクリスタマブの症例報告、診断を助ける血液検査（G-CSF、コンタクチン1抗体）やMRIの研究、6か国の患者さんの声を集めた研究も報告されています。</p></div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">2</span><h2>特に注目すべきニュース3選</h2></div>
+      <div class="features">
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">治療</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>エファルチギモド、日本の実臨床で典型的CIDPと多巣性CIDPに使用</h3>
+          <p class="body">エファルチギモドは2024年12月に日本でCIDPの治療薬として承認された薬です。典型的CIDPの患者さん4人と、多巣性CIDP（変異型）の患者さん4人に使った結果が報告されました。典型的CIDPでは3人、多巣性CIDPでは4人全員に改善がみられ、重い副作用はありませんでした。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>変異型のCIDPに対するデータはこれまで少なく、実際の診療での様子がわかる貴重な報告です。ただし合計8人の小規模な報告で、効果は確定していません。別の間接比較ではIVIgの方が改善率が高い（92.3%対66.5%）という結果もあり、どの薬が合うかは主治医との相談が必要です。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/43236163/" target="_blank" rel="noopener noreferrer">PubMed 43236163</a>
+        </article>
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">治療</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>増えた治療をどう選ぶか：CIDP治療アルゴリズム</h3>
+          <p class="body">免疫グロブリン、ステロイド、血液浄化療法の3つに、FcRn阻害薬が加わりました。どの治療をいつ選ぶかの道筋を、国際ガイドラインと臨床試験の結果をもとに整理した論文です。決まった順に強めていくのではなく、病気の勢いや治療への依存の度合いを見て個別に決めること、効果がなければ診断そのものを見直すことが強調されています。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>治療について主治医と話し合うときの全体図として役立ちます。早めの治療開始と定期的な効果の確認、必要以上の治療を避けることが、長い目で見た障害の予防につながるとされています。専門家による解説であり、新しい試験結果そのものではありません。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/43133582/" target="_blank" rel="noopener noreferrer">PubMed 43133582</a>
+        </article>
+        <article class="feature fade">
+          <div class="f-top">
+            <span class="chip research">研究</span>
+            <span class="chip kind">生活</span>
+            <span class="stars" aria-label="重要度4/5">★★★★<span>★</span></span>
+          </div>
+          <h3>6か国の患者さんに聞いた「CIDPとともに暮らす」実体験</h3>
+          <p class="body">6か国の患者さん17人と家族2人にインタビューした研究です。主な課題として、診断までに時間がかかること、移動の制限や疲労など日常生活への影響、医療者との関係、治療の負担が挙がりました。点滴治療（IVIG・SCIG）については、投与時間を短く、回数を少なく、自宅や近くの医療機関で受けやすくしてほしいという声が多く聞かれました。</p>
+          <div class="impact"><span class="lab">患者さんへの影響</span>患者さん自身の感じている負担が研究として記録されたことは、治療の開発や医療体制の見直しに声を届ける根拠になります。ご自身の困りごとを主治医に伝える際の参考にもなります。少人数への聞き取りであり、すべての患者さんに当てはまるとは限りません。</div>
+          <a class="src" href="https://pubmed.ncbi.nlm.nih.gov/43147509/" target="_blank" rel="noopener noreferrer">PubMed 43147509</a>
+        </article>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="sec-head"><span class="sec-num">3</span><h2>過去の治療法と比較して進歩が見られた点</h2></div>
+      <div class="shifts">
+        <div class="shift"><div class="topic">治療の選択肢と使い分け</div><p class="fromto"><span class="from">免疫グロブリン・ステロイド・血液浄化療法の3つから選ぶ</span><span class="arrow">→</span>FcRn阻害薬が加わり、病気の勢いに応じて個別に選ぶ考え方が整理された。エファルチギモドは変異型での実臨床報告が出た一方、間接比較ではIVIgの方が改善率が高く、使い分けの検討が続いている。</p></div>
+        <div class="shift"><div class="topic">難治例への治療</div><p class="fromto"><span class="from">複数の治療が効かない場合、血液浄化や免疫グロブリンに頼り続ける</span><span class="arrow">→</span>抗体をつくる細胞を標的とするテクリスタマブで、血液浄化と免疫グロブリンから離脱できた症例が報告された。ただし1例で、治療後に重い肺感染症が起きており、安全性の確認が課題。</p></div>
+        <div class="shift"><div class="topic">病状の追い方</div><p class="fromto"><span class="from">施設ごとに異なる検査や指標で経過を評価</span><span class="arrow">→</span>障害スコア・筋力・握力・感覚・患者さん自身の実感を組み合わせた標準的なモニタリングツールが提案された。</p></div>
+        <div class="shift"><div class="topic">診断の手がかり</div><p class="fromto"><span class="from">症状の経過と神経伝導検査、脳脊髄液検査が中心</span><span class="arrow">→</span>血液中のG-CSF値、コンタクチン1抗体を測る新しい検査法、神経根の腫れをみるMRIなど、診断を補う手段の研究が進んでいる（いずれも今後の検証が必要）。</p></div>
+      </div>
+    </section>
+
+    <nav class="pager" aria-label="ナビゲーション">
+      <a href="./">この号のトップ（5疾患一覧）へ</a>
+      <a href="../../">バックナンバー一覧へ</a>
+    </nav>
+
+    <footer class="foot">
+      <p class="note">本レポートは、PubMed掲載の実在論文（出典リンクは本物）をAIが要約したものです。要点整理を目的としており、医療上の助言ではありません。掲載論文の多くは症例報告や観察研究で、治療効果が確立したことを意味しません。個々の治療判断は必ず主治医とご相談ください。会報誌へ実掲載する際は、医療監修者による内容確認をおすすめします。</p>
+      <p class="meta"><span>出典：PubMed（各カードのリンク先）</span><span>作成日：2027年1月1日</span><span>公開範囲：リンクを知る方のみ</span></p>
+    </footer>
+  </div>
+</body>
+</html>
